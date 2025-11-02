@@ -1,0 +1,9 @@
+Sample file number 2
+This file has different content
+Error in line 3
+Some code here: function test() { return true; }
+No issues in this line
+Error: File not found
+Everything is working fine
+Another test line
+Final line

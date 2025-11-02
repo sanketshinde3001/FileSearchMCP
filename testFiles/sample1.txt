@@ -1,0 +1,10 @@
+This is a test file for searching.
+It contains some error messages.
+Error: Connection failed
+Warning: Low memory
+Another error occurred here
+Normal log entry
+ERROR: Critical failure
+Testing multiple keywords here
+Success message
+End of file

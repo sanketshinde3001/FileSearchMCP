@@ -1,0 +1,10 @@
+Demo file for MCP server testing
+Keyword search demonstration
+Apple, Banana, Cherry
+Error: Network timeout
+Success: Data loaded
+Searching for patterns
+Multiple error cases to test
+Warning: Deprecated function
+Info: Process completed
+Test completed successfully
